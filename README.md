@@ -17,11 +17,13 @@ To run this project locally, follow these simple steps:
 
 You only need a modern web browser (like Chrome, Firefox, or Edge).
 
+##[View Live](https://nhallecn.github.io/Recipe-Finder-app/)
+
 ### Installation
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR-USERNAME/recipe-finder.git](https://github.com/YOUR-USERNAME/recipe-finder.git)
+    git clone [https://github.com/nhallecn/recipe-finder.git](https://github.com/nhallecn/recipe-finder.git)
     ```
 2.  **Navigate to the project directory:**
     ```bash
