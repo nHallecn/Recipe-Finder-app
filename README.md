@@ -34,7 +34,6 @@ You only need a modern web browser (like Chrome, Firefox, or Edge).
 
     ```bash
     open index.html 
-    # Or, double-click the file
     ```
     Since the app makes API requests, it will work without needing a local server.
 
